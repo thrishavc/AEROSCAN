@@ -7,3 +7,7 @@ models/*.pt
 runs/
 .DS_Store
 Thumbs.db
+AEROSCAN_test_images/
+reports/
+presentations/
+results/
